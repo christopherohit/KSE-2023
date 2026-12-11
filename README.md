@@ -5,9 +5,34 @@
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/ResNet--101-58A6FF?style=flat-square" alt="ResNet-101" />
+  <img src="https://img.shields.io/badge/IEEE%20KSE-2023-00629B?style=flat-square" alt="IEEE KSE 2023" />
 </p>
 
 Deep learning object detection and pixel-level recognition framework built around a **ResNet-101** backbone with dual **PyTorch** and **TensorFlow** model implementations, multi-scale (`msc`) training support, and dataset/visualization utilities.
+
+---
+
+## Publication & Dataset Context
+
+This codebase supports the **VehiDE** research published at **IEEE KSE 2023**:
+
+- **Title**: *"VehiDE Dataset: New dataset for Automatic vehicle damage detection in Car insurance"*
+- **Venue**: *15th International Conference on Knowledge and Systems Engineering (IEEE KSE)*, Sep 2023
+- **DOI**: [https://doi.org/10.1109/KSE59128.2023.10299490](https://doi.org/10.1109/KSE59128.2023.10299490)
+- **Dataset Highlights**: 13,945 high-resolution images with 32,000+ annotations spanning 8 vehicle damage categories for automated car insurance inspection.
+- **Related Pipeline**: [`CarInspectionDamage`](https://github.com/christopherohit/CarInspectionDamage)
+
+```bibtex
+@inproceedings{huynh2023vehide,
+  title={VehiDE Dataset: New dataset for Automatic vehicle damage detection in Car insurance},
+  author={Huynh, Nhan and others},
+  booktitle={2023 15th International Conference on Knowledge and Systems Engineering (KSE)},
+  year={2023},
+  month={sep},
+  organization={IEEE},
+  doi={10.1109/KSE59128.2023.10299490}
+}
+```
 
 ---
 
